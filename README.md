@@ -1,2 +1,2 @@
 # JavaProject
-Basic to advance logical programming implementation using java.
+Basic to advanced logical programming implementation using Java
